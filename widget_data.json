@@ -1,7 +1,7 @@
 {
-  "updated_at": "12/21 01:58",
+  "updated_at": "12/21 05:05",
   "valid_until": "12/25",
-  "max_rate": 33.133,
+  "max_rate": 33.134,
   "global_emerg": false,
   "data": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "name": "Solana",
-      "price": "60.05",
+      "price": "60.09",
       "score": 13,
       "sent_icon": "🔴",
       "sent_text": "極度恐慌",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Render",
-      "price": "1.07",
+      "price": "1.06",
       "score": 13,
       "sent_icon": "🔴",
       "sent_text": "極度恐慌",
