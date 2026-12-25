@@ -1,5 +1,5 @@
 {
-  "updated_at": "12/26 00:52",
+  "updated_at": "12/26 05:45",
   "valid_until": "01/01",
   "max_rate": 33.117,
   "global_emerg": false,
@@ -32,12 +32,12 @@
     },
     {
       "name": "Solana",
-      "price": "60.92",
+      "price": "61.24",
       "score": 15,
       "sent_icon": "🔴",
       "sent_text": "極度恐慌",
       "signal_label": "熊市(中)",
-      "signal_price": "62.45",
+      "signal_price": "62.48",
       "signal_note": "已達標",
       "signal_color": "red",
       "is_crypto": true,
