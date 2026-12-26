@@ -1,7 +1,7 @@
 {
-  "updated_at": "12/26 09:48",
+  "updated_at": "12/26 15:50",
   "valid_until": "01/01",
-  "max_rate": 33.118,
+  "max_rate": 33.126,
   "global_emerg": false,
   "data": [
     {
@@ -32,12 +32,12 @@
     },
     {
       "name": "Solana",
-      "price": "61.43",
+      "price": "59.74",
       "score": 15,
       "sent_icon": "🔴",
       "sent_text": "極度恐慌",
       "signal_label": "熊市(中)",
-      "signal_price": "63.77",
+      "signal_price": "62.90",
       "signal_note": "已達標",
       "signal_color": "red",
       "is_crypto": true,
@@ -45,12 +45,12 @@
     },
     {
       "name": "Render",
-      "price": "1.05",
+      "price": "1.03",
       "score": 15,
       "sent_icon": "🔴",
       "sent_text": "極度恐慌",
       "signal_label": "熊市(中)",
-      "signal_price": "1.15",
+      "signal_price": "1.13",
       "signal_note": "已達標",
       "signal_color": "red",
       "is_crypto": true,
