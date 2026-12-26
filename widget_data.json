@@ -1,7 +1,7 @@
 {
-  "updated_at": "12/26 22:34",
+  "updated_at": "12/27 03:06",
   "valid_until": "01/01",
-  "max_rate": 33.104,
+  "max_rate": 33.109,
   "global_emerg": false,
   "data": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "name": "Solana",
-      "price": "60.11",
+      "price": "60.08",
       "score": 15,
       "sent_icon": "🔴",
       "sent_text": "極度恐慌",
